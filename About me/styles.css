@@ -1,0 +1,23 @@
+
+
+body{ 
+   background-image: url(https://c4.wallpaperflare.com/wallpaper/788/231/668/snoopy-dog-peanuts-hd-wallpaper-preview.jpg);
+    background-size: cover;;
+    background-size: cover;
+    width: 100%;
+    height: 70px;
+}
+
+  .hero-image {
+    width: 100%;
+    height: auto;
+    border: 2Px solid #082040;
+}
+
+.box{
+
+    background-color:whitesmoke ;
+    border-radius: 10PX ;
+    border-width: 50PX;
+    border: 10Px solid #082040;
+}
